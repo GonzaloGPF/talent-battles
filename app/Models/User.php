@@ -115,6 +115,7 @@ class User extends Authenticatable implements HasCommentsInterface, HasFavorites
         'verified_at' => 'datetime',
         'last_donation' => 'datetime',
         'claim_expires_at' => 'datetime',
+        'claim_link_sent_at' => 'datetime',
         'points' => 'float',
         'experience' => 'float',
         'rating' => 'float',
