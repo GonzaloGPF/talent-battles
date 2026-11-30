@@ -19,7 +19,7 @@ class FavoriteListFactory extends Factory
     {
         return [
             'created_by' => associateTo(User::class),
-            'name' => $this->faker->words(rand(1, 3), true),
+            'name' => $this->faker->unique()->words(rand(1, 3), true),
         ];
     }
 }
