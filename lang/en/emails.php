@@ -3,7 +3,7 @@
 return [
     'hello_name' => 'Hello, :name',
     'welcome' => 'Welcome, :name',
-    'footer_disclaimer' => 'Please, do not answer this mail',
+    'footer_disclaimer' => 'You can reply to this email if you have any questions.',
     'contact_with_us' => 'Contact with us clicking here',
     'welcome_body' => 'New User registered with the email :email. Please, verify your email by clicking in the button below.',
     'sale_congrats' => 'Congratulation for the sale!',
@@ -20,4 +20,10 @@ return [
     'greetings' => 'Greetings from :app',
     'invitation_email_header' => 'Hello :name! :creator have sent you an invitation to :app_name',
     'invitation_email_body' => 'We are very excited to get you in our Community. Please, click button below to create an account',
+    'claim_profile_subject' => 'Your profile on :app_name',
+    'claim_profile_body' => 'We are writing from :app_name, a website where producers and designers share their work and compete in battles. We created a profile with your name and your published work to show how the website works, and we did it without asking you. We are sorry.',
+    'claim_profile_choice' => 'Now you decide: you can keep the profile, with the email and password you choose, or delete it along with your music, your designs and their battles.',
+    'claim_profile_button' => 'Decide what happens to my profile',
+    'claim_profile_expiry' => 'The link is only for you: it works once and expires on :date. If you want to know where your data came from, or have any questions, reply to this email.',
+    'claim_profile_privacy' => 'More information in our [privacy policy](:url).',
 ];

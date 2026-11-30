@@ -3,7 +3,7 @@
 return [
     'hello_name' => 'Hola, :name',
     'welcome' => 'Bienvenido/a, :name',
-    'footer_disclaimer' => 'Por favor, no respondas a este correo',
+    'footer_disclaimer' => 'Puedes responder a este correo si tienes cualquier duda.',
     'contact_with_us' => 'Contacta con nosotros haciendo click aquí',
     'welcome_body' => 'Nuevo Usuario dado de alta con el correo :email. Por favor, verifica tu correo pulsando el botón de abajo.',
     'sale_congrats' => '¡Enhorabuena por la venta!',
@@ -20,4 +20,10 @@ return [
     'greetings' => 'Saludos desde :app_name',
     'invitation_email_header' => '¡Hola, :name! :creator te ha enviado una invitación a :app_name',
     'invitation_email_body' => 'Estamos muy emocionados de tenerte en nuestra comunidad. Por favor, haz clic en el botón de abajo para crear una cuenta',
+    'claim_profile_subject' => 'Tu perfil en :app_name',
+    'claim_profile_body' => 'Te escribimos desde :app_name, una web donde productores y diseñadores comparten su trabajo y compiten en batallas. Creamos un perfil con tu nombre y tu trabajo publicado para enseñar cómo funciona la web, y lo hicimos sin preguntarte. Lo sentimos.',
+    'claim_profile_choice' => 'Ahora decides tú: puedes quedarte el perfil, con el email y la contraseña que elijas, o borrarlo junto con tu música, tus diseños y sus batallas.',
+    'claim_profile_button' => 'Decidir qué pasa con mi perfil',
+    'claim_profile_expiry' => 'El enlace es solo para ti: sirve una vez y caduca el :date. Si quieres saber de dónde salen tus datos, o tienes cualquier duda, responde a este correo.',
+    'claim_profile_privacy' => 'Más información en nuestra [política de privacidad](:url).',
 ];
