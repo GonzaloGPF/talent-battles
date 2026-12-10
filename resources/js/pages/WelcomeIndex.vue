@@ -11,7 +11,7 @@
           style="max-width: 500px"
           v-text="Translator.t('seo.description')"
         />
-        <div class="d-flex flex-wrap justify-center ga-3">
+        <div class="d-flex flex-wrap justify-center ga-3 mt-6">
           <EnterAppButton
             :label="Translator.actionTitle('register')"
             initial-tab="to_register"
