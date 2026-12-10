@@ -13,6 +13,7 @@ export const useCompany = defineStore('company', () => {
     const pointsAwardVote = computed(() => companyData?.value?.points.awards.do_vote);
     const promoData = computed(() => companyData?.value?.services.promo);
     const createBattlePoints = computed(() => companyData?.value?.points?.prices?.create_battle);
+    const challenge = computed(() => companyData.value?.challenge);
     const fetchData = async () => {
         let { data } = await getJson('company');
 
@@ -39,6 +40,7 @@ export const useCompany = defineStore('company', () => {
         isLoaded,
         battleTTL,
         createBattlePoints,
+        challenge,
         pointsAwardVote,
         promoData,
         fetchData,

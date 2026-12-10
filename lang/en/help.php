@@ -46,6 +46,8 @@ return [
     'mark_all_notifications_as_read' => 'This will mark all Notifications as Read',
     'welcome_pre_header' => 'Welcome to',
     'welcome_subheader' => 'Listen, Sell, Buy and Compete',
+    'weekly_challenge_banner' => 'Weekly challenge is on: grab this sample and upload your beat tagged ":tag" before :deadline.',
+    'view_sample' => 'View Sample',
     'welcome_producers_header' => 'Producers',
     'welcome_producers_subheader' => 'Meet musicians to get inspired or challenged',
     'welcome_latest_beats' => 'Find out other tracks to get inspired',
