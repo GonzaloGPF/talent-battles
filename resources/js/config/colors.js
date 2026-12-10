@@ -1,6 +1,7 @@
 import vuetifyColors from 'vuetify/lib/util/colors';
 
 const brand = vuetifyColors.blueGrey.base;
+const primary = vuetifyColors.amber.darken2;
 const info = vuetifyColors.blue.base;
 const success = vuetifyColors.green.base;
 const warning = vuetifyColors.yellow.base;
@@ -13,8 +14,8 @@ const song = vuetifyColors.pink.base;
 const sample = vuetifyColors.purple.base;
 
 const Colors = {
-    // primary: vuetifyColors.red.darken1, // #E53935
-    // secondary: vuetifyColors.red.lighten4, // #FFCDD2
+    primary: primary,
+    secondary: brand,
     success: success,
     warning: warning,
     info: info,

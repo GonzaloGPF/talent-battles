@@ -1,6 +1,9 @@
 <template>
   <v-app-bar app>
-    <v-app-bar-nav-icon @click="$emit('left-menu-click', $event)">
+    <v-app-bar-nav-icon
+      v-if="showLeftMenu"
+      @click="$emit('left-menu-click', $event)"
+    >
       <app-icon
         :color="leftMenu ? 'blue' : 'white'"
         icon="mdi-menu"
@@ -56,6 +59,10 @@ defineProps({
   rightMenu: {
     type: Boolean,
     default: false
+  },
+  showLeftMenu: {
+    type: Boolean,
+    default: true
   },
 });
 const CartMenu = defineAsyncComponent(() => import('@/components/menu/CartMenu.vue'))
