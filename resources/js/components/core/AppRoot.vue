@@ -3,10 +3,12 @@
     <top-menu
       :left-menu="leftDrawer"
       :right-menu="rightDrawer"
+      :show-left-menu="! isGuestLanding"
       @left-menu-click.stop="leftDrawer = !leftDrawer"
       @right-menu-click.stop="rightDrawer = !rightDrawer"
     />
     <v-navigation-drawer
+      v-if="! isGuestLanding"
       :model-value="smAndDown ? leftDrawer : true"
       :rail="! leftDrawer"
       :temporary="smAndDown"
@@ -48,7 +50,8 @@ import TopMenu from '@/components/menu/TopMenu.vue';
 import Echo from '@/objects/Echo';
 import EventBus from '@/events/EventBus';
 import EventTypes from '@/events/EventTypes';
-import {defineAsyncComponent, onMounted, onUnmounted, ref, watch} from 'vue';
+import {computed, defineAsyncComponent, onMounted, onUnmounted, ref, watch} from 'vue';
+import {useRoute} from 'vue-router';
 import {useAuth} from '@/stores/auth';
 import {useErrors} from '@/stores/errors';
 import {useFlashMessages} from '@/stores/flashMessages';
@@ -63,8 +66,12 @@ import AppFeedback from '@/components/core/AppFeedback.vue'
 
 const RightNavigationList = defineAsyncComponent(() => import('@/components/lists/RightNavigationList.vue'))
 
+const route = useRoute();
 const { fetchMe, loadIdentity, setSocketId } = useAuth();
 const { user, isLogged } = storeToRefs(useAuth());
+
+// Guests get a clean landing at "/", without the side navigation; logged-in users keep the usual layout everywhere.
+const isGuestLanding = computed(() => route.name === 'welcome' && ! isLogged.value);
 const { pushFlashMessage } = useFlashMessages();
 const { setErrors } = useErrors();
 const flashMessage = ref(window.flash_message);

@@ -3,8 +3,9 @@
     v-if="!isLogged"
     :label="title"
     :modal="modal"
-    size="small"
-    variant="text"
+    :size="size"
+    :variant="variant"
+    :color="color"
     class="brand-font"
     @click="openModal"
   >
@@ -84,6 +85,30 @@ const REGISTER = 'to_register';
 const LOGIN = 'to_login';
 const PASSWORD = 'forgot_password';
 
+const props = defineProps({
+  label: {
+    type: String,
+    default: null
+  },
+  initialTab: {
+    type: String,
+    default: 'to_login',
+    validator: value => ['to_register', 'to_login', 'forgot_password'].includes(value)
+  },
+  size: {
+    type: String,
+    default: 'small'
+  },
+  variant: {
+    type: String,
+    default: 'text'
+  },
+  color: {
+    type: String,
+    default: null
+  },
+});
+
 const { setUser } = useAuth();
 const { isLogged } = storeToRefs(useAuth());
 const { postJson, loading } = useHttp();
@@ -103,8 +128,8 @@ const showModal = ref(false);
 const loginFormElement = ref(null);
 const registerFormElement = ref(null);
 const passwordFormElement = ref(null);
-const tab = ref(LOGIN);
-const title = computed(() => Translator.actionTitle('enter'));
+const tab = ref(props.initialTab);
+const title = computed(() => props.label || Translator.actionTitle('enter'));
 const { lg, xl, xxl } = useDisplay();
 const isBigScreen = computed(() => (lg.value || xl.value || xxl.value));
 const tabs = computed(() => [
