@@ -1,5 +1,7 @@
 <template>
   <div>
+    <ChallengeBanner />
+
     <div
       class="d-flex flex-column fill-height justify-center align-center text-white mb-10"
     >
@@ -42,6 +44,7 @@ import BattleList from '@/components/lists/BattleList.vue';
 import AppLogo from '@/components/core/AppLogo.vue'
 import AppButton from '@/components/core/AppButton.vue';
 import EnterAppButton from '@/components/buttons/EnterAppButton.vue';
+import ChallengeBanner from '@/components/alerts/ChallengeBanner.vue';
 import Translator from '@/objects/Translator';
 import { storeToRefs } from 'pinia';
 import { useAuth } from '@/stores/auth';

@@ -32,6 +32,7 @@ class ViewCompanyTest extends TestCase
             'points' => $getPointsData,
         ], [
             'battle_ttl' => config('company.battle_ttl'),
+            'challenge' => $companyService->getChallenge(),
         ]), $data);
     }
 

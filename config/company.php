@@ -32,6 +32,17 @@ return [
     'battle_ttl' => 5, // days
 
     /*
+     * The weekly challenge banner shown on the home page. Set 'active' to false between challenges, or update
+     * 'tag', 'track_id' (the common sample's track) and 'deadline' (a "Y-m-d" date) for the next one.
+     */
+    'challenge' => [
+        'active' => false,
+        'tag' => null,
+        'track_id' => null,
+        'deadline' => null,
+    ],
+
+    /*
      * Battles that Talent Battles keeps in progress, pairing creations whose owners accept challenges
      */
     'battles_in_progress' => 10,

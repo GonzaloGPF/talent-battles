@@ -46,6 +46,8 @@ return [
     'mark_all_notifications_as_read' => 'Esto marcará todas las Notificaciones como leídas',
     'welcome_pre_header' => 'Bienvenido a',
     'welcome_subheader' => 'Escucha, Vende, Compra y Compite',
+    'weekly_challenge_banner' => 'Reto semanal activo: usa este sample y sube tu beat con la etiqueta «:tag» antes del :deadline.',
+    'view_sample' => 'Ver Sample',
     'welcome_producers_header' => 'Productores',
     'welcome_producers_subheader' => 'Conoce otros músicos para obtener inspiración o nuevos desafíos',
     'welcome_latest_beats' => 'Encuentra otras pistas para inspirarte',

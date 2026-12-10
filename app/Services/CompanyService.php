@@ -21,7 +21,16 @@ class CompanyService
             'points' => $pointsData,
         ], [
             'battle_ttl' => config('company.battle_ttl'),
+            'challenge' => $this->getChallenge(),
         ]);
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    public function getChallenge(): array
+    {
+        return config('company.challenge');
     }
 
     /**
