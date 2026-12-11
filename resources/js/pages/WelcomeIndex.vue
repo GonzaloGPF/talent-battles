@@ -3,7 +3,8 @@
     <ChallengeBanner />
 
     <div
-      class="d-flex flex-column fill-height justify-center align-center text-white mb-10"
+      class="d-flex flex-column justify-center align-center text-white mb-10"
+      :style="! isLogged ? landingHeightStyle : null"
     >
       <AppLogo />
 
@@ -50,4 +51,7 @@ import { storeToRefs } from 'pinia';
 import { useAuth } from '@/stores/auth';
 
 const { isLogged } = storeToRefs(useAuth());
+
+// Centers the guest landing in the viewport, below the app bar and above the footer, both accounted for by Vuetify's layout vars.
+const landingHeightStyle = { minHeight: 'calc(100vh - var(--v-layout-top, 0px) - var(--v-layout-bottom, 0px))' };
 </script>
