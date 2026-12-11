@@ -10,6 +10,10 @@
     @include('partials.meta', ['meta' => $meta ?? null])
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/favicon.svg') }}">
 
+    @if (config('services.umami.website_id'))
+        <script defer src="{{ config('services.umami.script_url') }}" data-website-id="{{ config('services.umami.website_id') }}"></script>
+    @endif
+
     @vite(['resources/js/app.js'])
 </head>
 <body>

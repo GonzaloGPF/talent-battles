@@ -69,4 +69,10 @@ return [
     'aws' => [
         'api_gateway_endpoint' => env('AWS_API_GATEWAY_ENDPOINT'),
     ],
+
+    // Left unset locally and in staging so only production traffic is tracked.
+    'umami' => [
+        'website_id' => env('UMAMI_WEBSITE_ID'),
+        'script_url' => env('UMAMI_SCRIPT_URL', 'https://cloud.umami.is/script.js'),
+    ],
 ];
